@@ -25,7 +25,7 @@ This library requires:
 ## Documentation
 
 * [Sensor Product Page](https://www.adafruit.com/product/)
-* [Datasheet](https://cdn-shop.adafruit.com/product-files/5000/)
+* [Datasheet](https://look.ams-osram.com/m/565e57ee81583733/original/TCS3430-Color-and-ALS-sensor.pdf)
 
 ## License
 
